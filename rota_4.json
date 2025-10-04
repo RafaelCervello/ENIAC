@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.49698252, -23.46154053],
+          [-46.49728293, -23.46049729],
+          [-46.49658555, -23.45973946],
+          [-46.49507279, -23.45900130]
+        ]
+      },
+      "properties": { "nome": "Parque São Jorge → Terminal Central" }
+    }
+  ]
+}
